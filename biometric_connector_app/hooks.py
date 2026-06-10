@@ -148,23 +148,23 @@ app_license = "mit"
 # Scheduled Tasks
 # ---------------
 
-# scheduler_events = {
+scheduler_events = {
 # 	"all": [
 # 		"biometric_connector_app.tasks.all"
 # 	],
 # 	"daily": [
 # 		"biometric_connector_app.tasks.daily"
 # 	],
-# 	"hourly": [
-# 		"biometric_connector_app.tasks.hourly"
-# 	],
+	"hourly": [
+		"biometric_connector_app.biometric_connector_app.doctype.biometric_settings.biometric_settings.sync_biometric_attendance"
+    ],
 # 	"weekly": [
 # 		"biometric_connector_app.tasks.weekly"
 # 	],
 # 	"monthly": [
 # 		"biometric_connector_app.tasks.monthly"
 # 	],
-# }
+}
 
 # Testing
 # -------
